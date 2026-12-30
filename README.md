@@ -2,7 +2,7 @@
 
 BSc in **AI, Data & Management Sciences (AIDAMS)** — *CentraleSupélec & ESSEC Business School* (Paris)
 
-> **[Launch Interactive Portfolio Showcase (Web Frontend)](https://haokunli-student.github.io/haokunli-student/)** *(Enable GitHub Pages on `main / root` to activate)*
+> **Interactive Portfolio Showcase Portal:** [`quant-alpha-risk-suite`](https://github.com/haokunli-student/quant-alpha-risk-suite) · Web Frontend (GitHub Pages): `https://haokunli-student.github.io/quant-alpha-risk-suite/`
 
 I build transparent, leak-free quantitative research and portfolio risk systems in Python. Every public project below is **100% reproducible on public market data**, guarded by **automated anti-lookahead unit tests (`pytest` CI)**, and audited honestly for **transaction costs, turnover friction, and model limitations**.
 
